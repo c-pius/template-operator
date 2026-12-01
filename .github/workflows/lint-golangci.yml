@@ -17,7 +17,7 @@ jobs:
           go-version-file: 'go.mod'
           cache: false
       - name: Install yq
-        uses: kyma-project/lifecycle-manager/.github/actions/install-yq@main
+        uses: kyma-project/lifecycle-manager/.github/actions/install-yq@0f253f8be7bd16bda915951cc6a52ac2b369fa00 # main
         with:
           yq_version: 4.45.1
       - name: Run lint
